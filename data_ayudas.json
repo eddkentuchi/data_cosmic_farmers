@@ -1,0 +1,38 @@
+[
+  {
+    "Mejora": "Rotación de cultivo",
+    "Tipo de humedad afectada": "Ambas",
+    "Reducción de impacto": 1,
+    "Explicación / efecto jugable": "Mejora estructura del suelo y su capacidad de retención y drenaje. Reduce daño leve en cualquier condición."
+  },
+  {
+    "Mejora": "Hidrogel",
+    "Tipo de humedad afectada": "Falta de humedad",
+    "Reducción de impacto": 2,
+    "Explicación / efecto jugable": "Retiene agua en la zona radicular. Ideal en suelos secos o con sequías."
+  },
+  {
+    "Mejora": "Riego por goteo",
+    "Tipo de humedad afectada": "Falta de humedad",
+    "Reducción de impacto": 3,
+    "Explicación / efecto jugable": "Aporta humedad directamente a las raíces, evita estrés por déficit."
+  },
+  {
+    "Mejora": "Cama elevada",
+    "Tipo de humedad afectada": "Exceso de humedad",
+    "Reducción de impacto": 2,
+    "Explicación / efecto jugable": "Mejora drenaje y oxigenación del suelo, útil en zonas con lluvias o encharques."
+  },
+  {
+    "Mejora": "Tubería de desagüe",
+    "Tipo de humedad afectada": "Exceso de humedad",
+    "Reducción de impacto": 3,
+    "Explicación / efecto jugable": "Evita acumulación prolongada de agua, drena eficientemente."
+  },
+  {
+    "Mejora": "Cobertura vegetal (mulch)",
+    "Tipo de humedad afectada": "Ambas",
+    "Reducción de impacto": 1,
+    "Explicación / efecto jugable": "Regula evaporación (menos pérdida de agua) y reduce escorrentía; estabiliza el microclima del suelo."
+}
+]

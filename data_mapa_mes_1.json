@@ -1,0 +1,14 @@
+[
+  { "ID": 1,  "Date": "2023-01", "Precipitation (mm/dekad)": 2.4,  "Precipitacion Norm": "0.91%", "SWI (%)": "7.20%",  "NDVI (NDVI)": "0.29%" },
+  { "ID": 2,  "Date": "2023-02", "Precipitation (mm/dekad)": 3.28, "Precipitacion Norm": "1.25%", "SWI (%)": "9.20%",  "NDVI (NDVI)": "0.28%" },
+  { "ID": 3,  "Date": "2023-03", "Precipitation (mm/dekad)": 4.17, "Precipitacion Norm": "1.52%", "SWI (%)": "9.86%",  "NDVI (NDVI)": "0.26%" },
+  { "ID": 4,  "Date": "2023-04", "Precipitation (mm/dekad)": 1.34, "Precipitacion Norm": "0.45%", "SWI (%)": "10.80%", "NDVI (NDVI)": "0.26%" },
+  { "ID": 5,  "Date": "2023-05", "Precipitation (mm/dekad)": 4.46, "Precipitacion Norm": "1.63%", "SWI (%)": "14.48%", "NDVI (NDVI)": "0.26%" },
+  { "ID": 6,  "Date": "2023-06", "Precipitation (mm/dekad)": 2.56, "Precipitacion Norm": "1.15%", "SWI (%)": "16.92%", "NDVI (NDVI)": "0.26%" },
+  { "ID": 7,  "Date": "2023-07", "Precipitation (mm/dekad)": 14.05,"Precipitacion Norm": "4.68%", "SWI (%)": "25.13%", "NDVI (NDVI)": "0.27%" },
+  { "ID": 8,  "Date": "2023-08", "Precipitation (mm/dekad)": 23.86,"Precipitacion Norm": "8.07%", "SWI (%)": "25.81%", "NDVI (NDVI)": "0.27%" },
+  { "ID": 9,  "Date": "2023-09", "Precipitation (mm/dekad)": 10.4, "Precipitacion Norm": "3.91%", "SWI (%)": "20.59%", "NDVI (NDVI)": "0.31%" },
+  { "ID": 10, "Date": "2023-10", "Precipitation (mm/dekad)": 10.3, "Precipitacion Norm": "3.55%", "SWI (%)": "16.81%", "NDVI (NDVI)": "0.34%" },
+  { "ID": 11, "Date": "2023-11", "Precipitation (mm/dekad)": 3.62, "Precipitacion Norm": "1.35%", "SWI (%)": "11.52%", "NDVI (NDVI)": "0.34%" },
+  { "ID": 12, "Date": "2023-12", "Precipitation (mm/dekad)": 2.35, "Precipitacion Norm": "0.78%", "SWI (%)": "6.52%",  "NDVI (NDVI)": "0.34%" }
+]

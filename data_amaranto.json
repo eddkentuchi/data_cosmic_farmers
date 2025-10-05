@@ -1,0 +1,32 @@
+[
+  {
+    "Índice de Humedad del Suelo (%)": "0–10",
+    "Daño (0–5)": 5,
+    "Nota jugable": "Daño severo, cierre estomático.",
+    "Condición": "Sequía extrema"
+  },
+  {
+    "Índice de Humedad del Suelo (%)": "11–30",
+    "Daño (0–5)": 1,
+    "Nota jugable": "Planta ruda: aguanta bien.",
+    "Condición": "Sequía tolerada"
+  },
+  {
+    "Índice de Humedad del Suelo (%)": "31–60",
+    "Daño (0–5)": 0,
+    "Nota jugable": "Zona segura; buen vigor.",
+    "Condición": "Óptimo"
+  },
+  {
+    "Índice de Humedad del Suelo (%)": "61–80",
+    "Daño (0–5)": 2,
+    "Nota jugable": "Tolerable, ojo con raíces.",
+    "Condición": "Alta humedad"
+  },
+  {
+    "Índice de Humedad del Suelo (%)": "81–100",
+    "Daño (0–5)": 5,
+    "Nota jugable": "Alto riesgo de hongos/anoxia.",
+    "Condición": "Encharcado"
+}
+]

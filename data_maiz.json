@@ -1,0 +1,32 @@
+[
+  {
+    "Índice de Humedad del Suelo (%)": "0 – 20",
+    "Daño (0–5)": 5,
+    "Condición": "Sequía extrema",
+    "Nota jugable": "Marchitez y paro de crecimiento."
+  },
+  {
+    "Índice de Humedad del Suelo (%)": "21 – 40",
+    "Daño (0–5)": 3,
+    "Condición": "Déficit hídrico",
+    "Nota jugable": "Estrés moderado, menos biomasa."
+  },
+  {
+    "Índice de Humedad del Suelo (%)": "41 – 70",
+    "Daño (0–5)": 0,
+    "Condición": "Óptimo",
+    "Nota jugable": "Zona segura; máximo rendimiento."
+  },
+  {
+    "Índice de Humedad del Suelo (%)": "71 – 85",
+    "Daño (0–5)": 2,
+    "Condición": "Alta humedad",
+    "Nota jugable": "Riesgo leve si se prolonga."
+  },
+  {
+    "Índice de Humedad del Suelo (%)": "86 – 100",
+    "Daño (0–5)": 5,
+    "Condición": "Encharcado",
+    "Nota jugable": "Anoxia radicular, pudriciones."
+}
+]

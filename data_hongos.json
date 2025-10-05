@@ -1,0 +1,42 @@
+[
+  {
+    "Índice de Humedad del Suelo (%)": "0 – 40",
+    "Condición": "Seco o déficit",
+    "Presencia estimada de hongo (0–1)": 0.0,
+    "Impacto en daño (1–5)": 0,
+    "Explicación": "Sin condiciones para hongos, el suelo está demasiado seco.",
+    "Descripción del efecto en la planta": "Sin efecto o presencia mínima; raíces sanas."
+  },
+  {
+    "Índice de Humedad del Suelo (%)": "41 – 60",
+    "Condición": "Óptimo",
+    "Presencia estimada de hongo (0–1)": 0.1,
+    "Impacto en daño (1–5)": 0,
+    "Explicación": "Microbiota normal del suelo, sin proliferación de hongos dañinos.",
+    "Descripción del efecto en la planta": "Leve reducción de absorción de nutrientes, hojas más débiles."
+  },
+  {
+    "Índice de Humedad del Suelo (%)": "61 – 75",
+    "Condición": "Alta humedad",
+    "Presencia estimada de hongo (0–1)": 0.3,
+    "Impacto en daño (1–5)": 3,
+    "Explicación": "Aumenta la humedad en superficie, comienzan brotes leves de hongos.",
+    "Descripción del efecto en la planta": "Estrés moderado, marchitez parcial, raíces dañadas."
+  },
+  {
+    "Índice de Humedad del Suelo (%)": "76 – 85",
+    "Condición": "Muy húmedo",
+    "Presencia estimada de hongo (0–1)": 0.6,
+    "Impacto en daño (1–5)": 4,
+    "Explicación": "Alta actividad fúngica, riesgo moderado de daño radicular.",
+    "Descripción del efecto en la planta": "Necrosis radicular progresiva, reducción visible del crecimiento."
+  },
+  {
+    "Índice de Humedad del Suelo (%)": "86 – 100",
+    "Condición": "Saturado / encharcado",
+    "Presencia estimada de hongo (0–1)": 1.0,
+    "Impacto en daño (1–5)": 5,
+    "Explicación": "Proliferación total de hongos patógenos, raíces asfixiadas y necrosadas.",
+    "Descripción del efecto en la planta": "Infección total, colapso de raíces, muerte de planta."
+}
+]
